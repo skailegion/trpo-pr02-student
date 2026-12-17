@@ -1,0 +1,28 @@
+﻿@use 'variables' as v;
+
+@function space($multiplier) {
+  @return v.$space * $multiplier;
+}
+
+@mixin container {
+  width: 100%;
+  max-width: v.$container-max;
+  margin-inline: auto;
+  padding-inline: space(1);
+}
+
+@mixin interactive-control($bg: v.$surface, $color: v.$text) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: space(0.5) space(1);
+  border-radius: calc(v.$radius / 2);
+  border: 1px solid v.$border-color;
+  background-color: $bg;
+  color: $color;
+  font-weight: 500;
+  cursor: pointer;
+
+  &:hover { border-color: v.$accent; }
+  &:focus-visible { outline: 3px solid rgba(v.$accent, 0.35); outline-offset: 2px; }
+}

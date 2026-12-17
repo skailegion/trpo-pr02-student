@@ -1,0 +1,21 @@
+﻿@use 'variables' as v;
+@use 'mixins' as m;
+.filters {
+  background: v.$surface; padding: m.space(1.25); border-radius: v.$radius; border: 1px solid v.$border-color;
+  &__group { display: flex; flex-direction: column; gap: m.space(0.5); }
+  &__btn {
+    @include m.interactive-control(); justify-content: flex-start;
+    &--active { background: v.$accent; border-color: v.$accent; color: v.$surface; }
+  }
+}
+.card {
+  background: v.$surface; border-radius: v.$radius; border: 1px solid v.$border-color; padding: m.space(1); display: flex; flex-direction: column; justify-content: space-between;
+  &:hover { transform: translateY(-2px); }
+  &__media { background: v.$background; border-radius: calc(v.$radius / 2); padding: m.space(0.75); margin-bottom: m.space(0.75); display: flex; justify-content: center; }
+  &__badge { display: inline-block; align-self: flex-start; font-size: 0.75rem; font-weight: 600; color: v.$accent; background: rgba(v.$accent, 0.1); padding: m.space(0.25) m.space(0.5); border-radius: 999px; margin-bottom: m.space(0.5); }
+  &__footer { display: flex; justify-content: space-between; padding-top: m.space(0.75); border-top: 1px solid v.$border-color; margin-top: m.space(0.75); }
+  &__price { font-weight: 700; }
+  &__rating { color: v.$text-muted; font-size: 0.875rem; }
+}
+.info-banner, .empty-state { background: v.$surface; border-radius: v.$radius; border: 1px solid v.$border-color; padding: m.space(1.25); margin-bottom: m.space(1.5); }
+.empty-state { grid-column: 1 / -1; text-align: center; color: v.$text-muted; }

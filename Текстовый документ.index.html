@@ -1,0 +1,55 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практическая работа №2</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header"><div class="site-header__inner"><h1 class="site-header__title">Каталог учебных материалов</h1><span>ТРПО · ПР №2</span></div></header>
+  <main class="container">
+    <section class="info-banner"><h2>Адаптивный каталог на CSS Grid и SCSS</h2><p>Построено по данным из <code>dataset/catalog.csv</code> и <code>dataset/theme.json</code>.</p></section>
+    <div class="catalog-layout">
+      <aside class="filters"><h2>Категории</h2><div class="filters__group">
+        <button type="button" class="filters__btn filters__btn--active" data-category="all">Все (18)</button>
+        <button type="button" class="filters__btn" data-category="Книги">Книги (6)</button>
+        <button type="button" class="filters__btn" data-category="Курсы">Курсы (6)</button>
+        <button type="button" class="filters__btn" data-category="Инструменты">Инструменты (6)</button>
+        <button type="button" class="filters__btn" data-category="Архив">Архив (пусто)</button>
+      </div></aside>
+      <section class="catalog-grid" id="catalog">
+        <article class="card" data-category="Книги"><div><div class="card__media"><img src="images/product-01.svg" alt="Учебный товар 1"></div><span class="card__badge">Книги</span><h3>Учебный товар 1</h3></div><div class="card__footer"><span class="card__price">575 ₽</span><span class="card__rating">★ 4.0</span></div></article>
+        <article class="card" data-category="Курсы"><div><div class="card__media"><img src="images/product-02.svg" alt="Учебный товар 2"></div><span class="card__badge">Курсы</span><h3>Учебный товар 2</h3></div><div class="card__footer"><span class="card__price">660 ₽</span><span class="card__rating">★ 4.2</span></div></article>
+        <article class="card" data-category="Инструменты"><div><div class="card__media"><img src="images/product-03.svg" alt="Учебный товар 3"></div><span class="card__badge">Инструменты</span><h3>Учебный товар 3</h3></div><div class="card__footer"><span class="card__price">745 ₽</span><span class="card__rating">★ 4.4</span></div></article>
+        <article class="card" data-category="Книги"><div><div class="card__media"><img src="images/product-01.svg" alt="Учебный товар 4"></div><span class="card__badge">Книги</span><h3>Учебный товар 4</h3></div><div class="card__footer"><span class="card__price">830 ₽</span><span class="card__rating">★ 4.6</span></div></article>
+        <article class="card" data-category="Курсы"><div><div class="card__media"><img src="images/product-02.svg" alt="Учебный товар 5"></div><span class="card__badge">Курсы</span><h3>Учебный товар 5</h3></div><div class="card__footer"><span class="card__price">915 ₽</span><span class="card__rating">★ 4.8</span></div></article>
+        <article class="card" data-category="Инструменты"><div><div class="card__media"><img src="images/product-03.svg" alt="Учебный товар 6"></div><span class="card__badge">Инструменты</span><h3>Учебный товар 6</h3></div><div class="card__footer"><span class="card__price">1000 ₽</span><span class="card__rating">★ 3.8</span></div></article>
+        <article class="card" data-category="Книги"><div><div class="card__media"><img src="images/product-01.svg" alt="Учебный товар 7"></div><span class="card__badge">Книги</span><h3>Учебный товар 7</h3></div><div class="card__footer"><span class="card__price">1085 ₽</span><span class="card__rating">★ 4.0</span></div></article>
+        <article class="card" data-category="Курсы"><div><div class="card__media"><img src="images/product-02.svg" alt="Учебный товар 8"></div><span class="card__badge">Курсы</span><h3>Учебный товар 8</h3></div><div class="card__footer"><span class="card__price">1170 ₽</span><span class="card__rating">★ 4.2</span></div></article>
+        <article class="card" data-category="Инструменты"><div><div class="card__media"><img src="images/product-03.svg" alt="Учебный товар 9"></div><span class="card__badge">Инструменты</span><h3>Учебный товар 9</h3></div><div class="card__footer"><span class="card__price">1255 ₽</span><span class="card__rating">★ 4.4</span></div></article>
+        <article class="card" data-category="Книги"><div><div class="card__media"><img src="images/product-01.svg" alt="Учебный товар 10"></div><span class="card__badge">Книги</span><h3>Учебный товар 10</h3></div><div class="card__footer"><span class="card__price">1340 ₽</span><span class="card__rating">★ 4.6</span></div></article>
+        <article class="card" data-category="Курсы"><div><div class="card__media"><img src="images/product-02.svg" alt="Учебный товар 11"></div><span class="card__badge">Курсы</span><h3>Учебный товар 11</h3></div><div class="card__footer"><span class="card__price">1425 ₽</span><span class="card__rating">★ 4.8</span></div></article>
+        <article class="card" data-category="Инструменты"><div><div class="card__media"><img src="images/product-03.svg" alt="Учебный товар 12"></div><span class="card__badge">Инструменты</span><h3>Учебный товар 12</h3></div><div class="card__footer"><span class="card__price">1510 ₽</span><span class="card__rating">★ 3.8</span></div></article>
+        <article class="card" data-category="Книги"><div><div class="card__media"><img src="images/product-01.svg" alt="Учебный товар 13"></div><span class="card__badge">Книги</span><h3>Учебный товар 13</h3></div><div class="card__footer"><span class="card__price">1595 ₽</span><span class="card__rating">★ 4.0</span></div></article>
+        <article class="card" data-category="Курсы"><div><div class="card__media"><img src="images/product-02.svg" alt="Учебный товар 14"></div><span class="card__badge">Курсы</span><h3>Учебный товар 14</h3></div><div class="card__footer"><span class="card__price">1680 ₽</span><span class="card__rating">★ 4.2</span></div></article>
+        <article class="card" data-category="Инструменты"><div><div class="card__media"><img src="images/product-03.svg" alt="Учебный товар 15"></div><span class="card__badge">Инструменты</span><h3>Учебный товар 15</h3></div><div class="card__footer"><span class="card__price">1765 ₽</span><span class="card__rating">★ 4.4</span></div></article>
+        <article class="card" data-category="Книги"><div><div class="card__media"><img src="images/product-01.svg" alt="Учебный товар 16"></div><span class="card__badge">Книги</span><h3>Учебный товар 16</h3></div><div class="card__footer"><span class="card__price">1850 ₽</span><span class="card__rating">★ 4.6</span></div></article>
+        <article class="card" data-category="Курсы"><div><div class="card__media"><img src="images/product-02.svg" alt="Учебный товар 17"></div><span class="card__badge">Курсы</span><h3>Учебный товар 17</h3></div><div class="card__footer"><span class="card__price">1935 ₽</span><span class="card__rating">★ 4.8</span></div></article>
+        <article class="card" data-category="Инструменты"><div><div class="card__media"><img src="images/product-03.svg" alt="Учебный товар 18"></div><span class="card__badge">Инструменты</span><h3>Учебный товар 18</h3></div><div class="card__footer"><span class="card__price">2020 ₽</span><span class="card__rating">★ 3.8</span></div></article>
+        <div class="empty-state" id="empty-state" hidden>По выбранной категории товаров нет.</div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container">РТУ МИРЭА · ТРПО · 2026</div></footer>
+  <script>
+    const btns = document.querySelectorAll('.filters__btn'), cards = document.querySelectorAll('.card'), empty = document.getElementById('empty-state');
+    btns.forEach(b => b.addEventListener('click', () => {
+      btns.forEach(x => x.classList.remove('filters__btn--active')); b.classList.add('filters__btn--active');
+      let count = 0;
+      cards.forEach(c => { const ok = b.dataset.category === 'all' || c.dataset.category === b.dataset.category; c.hidden = !ok; if (ok) count++; });
+      empty.hidden = count > 0;
+    }));
+  </script>
+</body>
+</html>

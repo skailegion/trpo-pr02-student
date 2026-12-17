@@ -1,0 +1,17 @@
+﻿@use 'variables' as v;
+@use 'mixins' as m;
+.container { @include m.container; }
+.site-header {
+  background: v.$header-bg; color: v.$surface; padding-block: m.space(1); margin-bottom: m.space(1.5);
+  &__inner { @include m.container; display: flex; align-items: center; justify-content: space-between; }
+  &__title { margin: 0; font-size: 1.25rem; }
+}
+.catalog-layout {
+  display: grid; grid-template-columns: 260px 1fr; gap: m.space(1.5); align-items: start;
+  @media (max-width: v.$bp-tablet) { grid-template-columns: 1fr; }
+}
+.catalog-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: m.space(1.25);
+  @media (max-width: v.$bp-mobile) { grid-template-columns: 1fr; gap: m.space(0.75); }
+}
+.site-footer { border-top: 1px solid v.$border-color; background: v.$surface; padding-block: m.space(1.25); margin-top: m.space(2); color: v.$text-muted; font-size: 0.9rem; }
